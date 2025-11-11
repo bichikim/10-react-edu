@@ -1,54 +1,112 @@
-# React + TypeScript + Vite
+# React 교육 프로젝트
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React + TypeScript + Vite를 사용한 React 학습 프로젝트입니다.
 
-Currently, two official plugins are available:
+## 기술 스택
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 19** - UI 라이브러리
+- **TypeScript** - 타입 안정성
+- **Vite** - 빌드 도구 및 개발 서버
+- **React Router 7** - 라우팅
+- **TanStack Query** - 데이터 페칭 및 상태 관리
+- **Tailwind CSS 4** - 스타일링
+- **Vitest** - 테스트 프레임워크
+- **Immer** - 불변성 관리
+- **React Error Boundary** - 에러 처리
 
-## Expanding the ESLint configuration
+## 프로젝트 구조
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```
+src/
+├── routes/
+│   ├── content1/     # JSX 기초, Props, 이벤트 처리
+│   ├── content2/     # 렌더링, State, useReducer
+│   ├── content3/     # Hooks (useEffect, useRef 등)
+│   ├── content4/     # Context, Suspense, Error Boundary
+│   ├── content6/     # Immer
+│   └── mini-project/ # 영화 검색 프로젝트
+├── utils/
+│   └── api/          # API 유틸리티
+└── App.tsx           # 메인 앱 컴포넌트
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 시작하기
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 설치
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
+```bash
+npm install
 ```
+
+### 개발 서버 실행
+
+```bash
+npm run dev
+```
+
+개발 서버는 `http://localhost:5173`에서 실행됩니다.
+
+### 빌드
+
+```bash
+npm run build
+```
+
+### 미리보기
+
+```bash
+npm run preview
+```
+
+### 테스트
+
+```bash
+npm test
+```
+
+### 린트
+
+```bash
+npm run lint
+```
+
+## 주요 학습 내용
+
+### Content 1: JSX 기초
+- JSX 요소 생성
+- 조건부 렌더링
+- 리스트 렌더링
+- Props 전달 및 타입 정의
+- 이벤트 처리
+
+### Content 2: State & 렌더링
+- 컴포넌트 렌더링
+- State 업데이트
+- useReducer
+- 상태 끌어올리기 (Lifting State Up)
+
+### Content 3: Hooks
+- useEffect
+- useRef
+- 의존성 배열 관리
+- 커스텀 훅
+
+### Content 4: 고급 기능
+- Context API
+- Suspense
+- Error Boundary
+- Debounce & Throttle
+
+### Content 6: 상태 관리
+- Immer를 활용한 불변성 관리
+
+## 미니 프로젝트
+
+영화 검색 애플리케이션을 포함하고 있습니다.
+
+## 개발 환경
+
+- Node.js
+- npm
+- TypeScript 5.7
+- Vite 6
