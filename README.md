@@ -1,11 +1,81 @@
-# React + TypeScript + Vite
+# React Education Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React 학습을 위한 교육용 프로젝트입니다. React의 핵심 개념들을 단계별로 학습할 수 있도록 구성되어 있습니다.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React** 19.1.0
+- **TypeScript** 5.7.2
+- **Vite** 6.2.5
+- **React Router** 7.5.0
+- **React Query** (@tanstack/react-query) 5.71.1
+- **Tailwind CSS** 4.0.17
+- **Vitest** 1.6.1
+- **Immer** 10.1.1
+- **Axios** 1.8.4
+
+## Getting Started
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+### Build
+
+```bash
+npm run build
+```
+
+### Preview
+
+```bash
+npm run preview
+```
+
+### Testing
+
+```bash
+npx vitest
+```
+
+### Linting
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```
+src/
+├── routes/
+│   ├── content1/     # JSX, Components, Props
+│   ├── content2/     # State, Rendering, Hooks
+│   ├── content3/     # useEffect, Refs, Custom Hooks
+│   ├── content4/     # Context, Suspense, Error Boundary
+│   ├── content6/     # Immer
+│   └── mini-project/ # Movie Search Project
+├── utils/
+│   └── api/          # API utilities
+└── App.tsx           # Main app with routing
+```
+
+## Learning Contents
+
+- **Content1**: JSX, Components, Props, Events
+- **Content2**: State Management, Rendering, useReducer
+- **Content3**: useEffect, Refs, Custom Hooks
+- **Content4**: Context API, Suspense, Error Boundary, Debounce/Throttle
+- **Content6**: Immer for immutable updates
+- **Mini Project**: Movie search application using React Query
 
 ## Expanding the ESLint configuration
 
